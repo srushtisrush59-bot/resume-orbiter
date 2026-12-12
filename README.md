@@ -1,6 +1,7 @@
 # Terra-Logic Command
 
 Terra-Logic is an advanced, AI-driven precision farming dashboard. Built with Next.js and Three.js, it provides an interactive 3D field map to monitor soil health, automate irrigation through the "Anti-Gravity" protocol, and use Gemini 3 Flash to detect crop diseases via image upload.
+Deployment link : resume-orbiter-bxizu8tc5-mind-mesh10.vercel.app
 
 ## Features
 
