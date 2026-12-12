@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+.vercel/
+*.tsbuildinfo
+npm-debug.log*
+yarn-*.log
+.DS_Store
+.env*
+!.env.example
+.github/modernize/.runtime/
